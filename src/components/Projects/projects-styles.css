@@ -96,3 +96,36 @@
     font-size: 20px;
   }
 }
+
+.project-thumbs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.project-thumb {
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  background: none;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.15s;
+}
+
+.project-thumb:hover,
+.project-thumb.selected {
+  opacity: 1;
+}
+
+.project-thumb.selected {
+  border-color: var(--text-color);
+}
+
+.project-thumb img {
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+  display: block;
+}

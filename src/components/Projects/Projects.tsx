@@ -1,15 +1,16 @@
 import './projects-styles.css';
 import { projects } from '@content';
 import { Header } from '@components/reusable';
+import ProjectImage from './ProjectImage';
 
 const Projects = () => {
   return (
     <div className='content projects-section'>
       <Header>Projects</Header>
       <div className='projects-list'>
-        {projects.map(({ title, image, description, tags, demoUrl, demoLabel = 'Play', githubUrl }, index) => (
+        {projects.map(({ title, image, gallery, description, tags, demoUrl, demoLabel = 'Play', githubUrl }, index) => (
           <div className='project-card' key={index}>
-            <img className='project-image' alt={title} src={image} loading='lazy' />
+            <ProjectImage title={title} image={image} gallery={gallery} />
             <div className='project-text'>
               <h3 className='project-title'>{title}</h3>
               <p className='project-description'>{description}</p>
