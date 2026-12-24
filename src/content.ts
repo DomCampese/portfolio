@@ -3,6 +3,7 @@ import journalerImage from '@images/journaler.webp';
 import jumpyballImage from '@images/jumpyball.webp';
 import chatioImage from '@images/chatio.webp';
 import backroomsImage from '@images/backrooms.webp';
+import domsCalendarImage from '@images/doms-calendar.webp';
 import { ReactLogo, TSLogo, HTMLLogo, CSSLogo, SassLogo, DotNetLogo, CSharpLogo, CPlusPlusLogo, JavaLogo, PythonLogo, DjangoLogo, AngularLogo, KotlinLogo, SpringBootLogo, KubernetesLogo, GitHubActionsLogo, ViteLogo, JestLogo } from '@components/svgs';
 
 export interface SkillItem {
@@ -16,6 +17,7 @@ export interface ProjectItem {
   description: string
   tags: string[]
   demoUrl?: string
+  demoLabel?: string
   githubUrl?: string
 }
 
@@ -55,6 +57,15 @@ export const projects: ProjectItem[] = [
     tags: ['C++', 'raylib', 'WebAssembly', 'Game Development'],
     demoUrl: 'https://domcampese.github.io/backrooms-game/',
     githubUrl: 'https://github.com/DomCampese/backrooms-game',
+  },
+  {
+    image: domsCalendarImage,
+    title: "Dom's Calendar",
+    description: "AI experiment: a shared calendar built with Claude Opus 5.6 to help me get better at organizing my social life. Friends log in with a password to see what I have coming up and suggest plans, and I approve or decline them. It warns about overlapping plans and emails me each suggestion. The site is on GitHub Pages, with a Cloudflare Worker and a D1 database behind it. The calendar itself is private, but anyone can read the page that explains it.",
+    tags: ['TypeScript', 'Preact', 'Cloudflare Workers', 'D1'],
+    demoUrl: 'https://domcampese.github.io/doms-calendar/about/',
+    demoLabel: 'Visit',
+    githubUrl: 'https://github.com/DomCampese/doms-calendar',
   },
   {
     image: journalerImage,
