@@ -4,6 +4,8 @@ import jumpyballImage from '@images/jumpyball.webp';
 import chatioImage from '@images/chatio.webp';
 import backroomsImage from '@images/backrooms.webp';
 import backroomsPoolroomsImage from '@images/backrooms-poolrooms.webp';
+import backroomsCasinoImage from '@images/backrooms-casino.webp';
+import backroomsFunImage from '@images/backrooms-fun.webp';
 import backroomsTheaterImage from '@images/backrooms-theater.webp';
 import backroomsMotionImage from '@images/backrooms-motion.webp';
 import backroomsLevel1Image from '@images/backrooms-level1.webp';
@@ -57,11 +59,11 @@ export const skills: SkillItem[] = [
 export const projects: ProjectItem[] = [
   {
     image: backroomsImage,
-    gallery: [backroomsPoolroomsImage, backroomsTheaterImage, backroomsMotionImage, backroomsLevel1Image],
+    gallery: [backroomsTheaterImage, backroomsMotionImage, backroomsCasinoImage, backroomsLevel1Image, backroomsPoolroomsImage, backroomsFunImage],
     title: 'The Backrooms',
     description: 'AI experiment: a backrooms horror game in a small C++ codebase on raylib, with procedurally generated worlds, textures, and sound. A run is one descent through seven levels, each with its own look, rules, and things hunting you. It also compiles to WebAssembly, so the live demo is the real game running in the browser, with touch controls on a phone. Mostly generated to see how far I could push the newer models and what I could learn about how lower level games are built. In active development.',
     tags: ['C++', 'raylib', 'WebAssembly', 'Game Development'],
-    demoUrl: 'https://domcampese.github.io/backrooms-game/',
+    demoUrl: 'https://backrooms.domcampese.com/',
     githubUrl: 'https://github.com/DomCampese/backrooms-game',
   },
   {
