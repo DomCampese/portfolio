@@ -63,7 +63,7 @@ export const projects: ProjectItem[] = [
     title: 'The Backrooms',
     description: 'AI experiment: a backrooms horror game in a small C++ codebase on raylib, with procedurally generated worlds, textures, and sound. A run is one descent through seven levels, each with its own look, rules, and things hunting you. It also compiles to WebAssembly, so the live demo is the real game running in the browser, with touch controls on a phone. Mostly generated to see how far I could push the newer models and what I could learn about how lower level games are built. In active development.',
     tags: ['C++', 'raylib', 'WebAssembly', 'Game Development'],
-    demoUrl: 'https://domcampese.github.io/backrooms-game/',
+    demoUrl: 'https://backrooms.domcampese.com/',
     githubUrl: 'https://github.com/DomCampese/backrooms-game',
   },
   {
