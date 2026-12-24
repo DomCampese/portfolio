@@ -69,7 +69,7 @@ export const projects: ProjectItem[] = [
     title: "Dom's Calendar",
     description: "AI experiment: a shared calendar built with Claude Opus 5.6 to help me get better at organizing my social life. Friends log in with a password to see what I have coming up and suggest plans, and I approve or decline them. It warns about overlapping plans and emails me each suggestion. The site is on GitHub Pages, with a Cloudflare Worker and a D1 database behind it. The calendar itself is private, but anyone can read the page that explains it.",
     tags: ['TypeScript', 'Preact', 'Cloudflare Workers', 'D1'],
-    demoUrl: 'https://domcampese.github.io/doms-calendar/about/',
+    demoUrl: 'https://calendar.domcampese.com/about/',
     demoLabel: 'Visit',
     githubUrl: 'https://github.com/DomCampese/doms-calendar',
   },
