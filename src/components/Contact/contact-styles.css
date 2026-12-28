@@ -69,3 +69,73 @@
 .contact-form button:active {
   background: var(--button-background);
 }
+
+.contact-form button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.send-error {
+  display: flex;
+  gap: 8px;
+  margin: 0 0 4px;
+  font-size: 15px;
+  color: var(--failure-text-color);
+}
+
+.content .send-error {
+  line-height: 1.5;
+}
+
+.send-error svg {
+  flex-shrink: 0;
+  width: 20px;
+  height: 22px;
+}
+
+.sent h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  outline: none;
+}
+
+.sent h3 svg {
+  width: 24px;
+  height: 24px;
+  color: var(--success-text-color);
+}
+
+.sent p {
+  margin: 10px 0 0;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.sent b {
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.sent button {
+  min-height: 44px;
+  margin-top: 12px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--primary-color);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+  cursor: pointer;
+}
+
+.sent button:hover {
+  color: var(--primary-color-highlighted);
+}
