@@ -32,6 +32,7 @@ const App = () => {
           <div id={Section.PROJECTS}><Projects /></div>
           <div id={Section.CONTACT}><Contact /></div>
         </main>
+        <footer className='content version'>Version {import.meta.env.VITE_VERSION}</footer>
       </div>
     </>
   );
